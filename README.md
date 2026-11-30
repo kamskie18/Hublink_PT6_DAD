@@ -51,6 +51,10 @@ dotnet publish .\RouteWatch.Desktop\RouteWatch.Desktop.csproj -c Release -r win-
 .\publish\win-x64\RouteWatch.Desktop.exe
 ```
 
+## Author
+
+- Kamil (Individual / Solo Submission)
+
 ## AI-Assisted Contributions
 
 AI assistance was used to diagnose defects in `RouteWatch.Core`, implement the `TC-01` through `TC-08` xUnit test suite in `RouteWatch.Tests/ShipmentTests.cs`, verify the self-contained Windows x64 build, and draft documentation.
